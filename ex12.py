@@ -6,7 +6,7 @@ import string
 def gerar_senha(comprimento):
     senha = ""
     for i in range(comprimento):
-        senha += random.choice(string.ascii_letters)
+        senha += random.choice(string.ascii_letters + string.digits)
 
     print(senha)
 
